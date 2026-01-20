@@ -1,4 +1,4 @@
-# CA Monk Blog Application 🚀
+# CA Monk Blog Application 
 
 > A professional, modern, and responsive blog application developed as a frontend assignment for CA Monk.
 
@@ -6,26 +6,26 @@ This project showcases a production-ready React application featuring advanced s
 
 ---
 
-## 📖 Table of Contents
+##  Table of Contents
 
 - [Project Overview](#-project-overview)
-- [✨ Key Features](#-key-features)
-- [🛠️ Tech Stack & Architecture](#-tech-stack--architecture)
-- [⚙️ Installation & Setup](#-installation--setup)
-- [� Project Structure](#-project-structure)
-- [🔌 API Documentation](#-api-documentation)
-- [🎨 Design Decisions](#-design-decisions)
-- [✅ Assignment Compliance](#-assignment-compliance)
+- [ Key Features](#-key-features)
+- [ Tech Stack & Architecture](#-tech-stack--architecture)
+- [ Installation & Setup](#-installation--setup)
+- [ Project Structure](#-project-structure)
+- [ API Documentation](#-api-documentation)
+- [ Design Decisions](#-design-decisions)
+- [Assignment Compliance](#-assignment-compliance)
 
 ---
 
-## 🔭 Project Overview
+##  Project Overview
 
 The **CA Monk Blog App** is designed to be a "Finance/Professional" themed platform. It goes beyond simple CRUD operations by implementing a personalized user experience with local bookmarks, social interactions (likes/comments), and a refined visual identity.
 
 The application uses **JSON Server** to mock a RESTful API, providing realistic data persistence for blogs, likes, and comments, while using **LocalStorage** for client-side persistence of "Saved Blogs".
 
-### 📸 Project Previews
+###  Project Previews
 
 ![Dashboard Preview](./public/preview-dashboard.png)
 *Figure 1: Dashboard with Glassmorphism Navbar and Blog Lists*
@@ -35,21 +35,21 @@ The application uses **JSON Server** to mock a RESTful API, providing realistic 
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 1. 📝 Blog Management
+### 1.  Blog Management
 -   **Browse Articles**: View a paginated-style list of articles.
 -   **Filtering**: Instantly filter blogs by categories (e.g., Finance, Tech, Career).
 -   **Sorting**: Sort articles by "Newest" or "Oldest" to find relevant content.
 -   **Read Mode**: A dedicated, typography-optimized reading view for individual articles.
 -   **Create Post**: A complete form with validation to publish new content, including category selection and cover image URL.
 
-### 2. ❤️ User Interaction & Engagement
+### 2.  User Interaction & Engagement
 -   **Like System**: Users can like articles. The UI updates instantly (optimistic update) while the request is sent to the server.
 -   **Comments**: A fully functional comment section per blog post. Users can add comments which are saved to the backend.
 -   **Saved Blogs**: users can "bookmark" articles for later reading. This list is persisted in the browser's LocalStorage, ensuring favorites remain even after a refresh.
 
-### 3. 🎨 UI/UX Excellence
+### 3.  UI/UX Excellence
 -   **Glassmorphism Navbar**: A sticky, translucent header that blurs the content behind it for a modern feel.
 -   **Responsive Design**: Mobile-first approach. The layout adapts gracefully from mobile drawers to desktop grids.
 -   **Micro-interactions**: Smooth hover effects on cards, buttons, and badges.
@@ -58,7 +58,7 @@ The application uses **JSON Server** to mock a RESTful API, providing realistic 
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 This project is built using a modern React ecosystem focused on performance and developer experience.
 
@@ -80,7 +80,7 @@ This project is built using a modern React ecosystem focused on performance and 
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 Follow these steps to get the project running on your local machine.
 
@@ -119,7 +119,7 @@ Follow these steps to get the project running on your local machine.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 src/
@@ -149,7 +149,7 @@ src/
 
 ---
 
-## 🔌 API Documentation
+##  API Documentation
 
 The mock backend (`db.json`) serves the following resources.
 
@@ -167,7 +167,7 @@ The mock backend (`db.json`) serves the following resources.
 
 ---
 
-## 🎨 Design Decisions
+##  Design Decisions
 
 1.  **Professional Palette**: We moved away from generic colors to a specific "Navy & Slate" palette to reflect a serious, finance-oriented platform.
 2.  **Card Layout**: Blog cards use a clean layout with badges for categories, ensuring information is scannable.
@@ -175,7 +175,7 @@ The mock backend (`db.json`) serves the following resources.
 
 ---
 
-## ✅ Assignment Compliance Checklist
+##  Assignment Compliance Checklist
 
 -   [x] **TanStack Query**: Used `useQuery` for fetching and `useMutation` for mutations.
 -   [x] **Tailwind CSS**: 100% of the styling is utility-first Tailwind.
@@ -184,5 +184,3 @@ The mock backend (`db.json`) serves the following resources.
 -   [x] **Functionality**: Create, Read, List, Filter, Sort are all functional.
 
 ---
-
-**Built with ❤️ for CA Monk.**
